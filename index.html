@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Game</title>
+    <meta name="theme-color" content="#0f0f23" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="timer">
+      <p>
+        <span class="timer__minuti">00</span>
+        <span class="timer__secondi">00</span>
+      </p>
+    </section>
+
+    <section class="board">
+      <div class="carta" data-forma="quadrato">
+        <img class="fronte" src="immagini/quadrato.svg" alt="Quadrato" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="quadrato">
+        <img class="fronte" src="immagini/quadrato.svg" alt="Quadrato" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="triangolo">
+        <img class="fronte" src="immagini/triangolo.svg" alt="Triangolo" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="triangolo">
+        <img class="fronte" src="immagini/triangolo.svg" alt="Triangolo" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="cerchio">
+        <img class="fronte" src="immagini/cerchio.svg" alt="Cerchio" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="cerchio">
+        <img class="fronte" src="immagini/cerchio.svg" alt="Cerchio" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="stella">
+        <img class="fronte" src="immagini/stella.svg" alt="Stella" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="stella">
+        <img class="fronte" src="immagini/stella.svg" alt="Stella" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="x">
+        <img class="fronte" src="immagini/x.svg" alt="X" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="x">
+        <img class="fronte" src="immagini/x.svg" alt="X" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="v">
+        <img class="fronte" src="immagini/v.svg" alt="V" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+
+      <div class="carta" data-forma="v">
+        <img class="fronte" src="immagini/v.svg" alt="V" />
+        <img class="retro" src="immagini/retro-carta.svg" alt="Carta Memory" />
+      </div>
+    </section>
+
+    <!-- Leaderboard con nuovo design -->
+    <div class="leaderboard-toggle">
+      <button id="toggleLeaderboard">📊</button>
+    </div>
+
+    <div class="leaderboard" id="leaderboard">
+      <div class="leaderboard-header">
+        <h3>🏆 Classifica</h3>
+        <button class="close-btn" id="closeLeaderboard">✕</button>
+      </div>
+      <div class="leaderboard-content" id="leaderboardContent">
+        <!-- Contenuto generato dinamicamente -->
+      </div>
+    </div>
+
+    <div class="modal" hidden>
+      <div class="modal-content">
+        <p>Congratulazioni! <span class="emoji">🥳</span> Hai vinto!</p>
+        <button class="giocaDinuovo">Gioca di nuovo</button>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
